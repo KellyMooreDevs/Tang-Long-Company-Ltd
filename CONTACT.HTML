@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Branches | TL-TRENDS</title>
+    <style>
+        :root { --gold: #D4AF37; --light-gold: #F3E5AB; --white: #FFFFFF; --dark: #121212; --grey: #1E1E1E; --light-grey: #f9f9f9; --text-dark: #333333; --text-light: #f4f4f4; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: var(--light-grey); color: var(--text-dark); line-height: 1.6; display: flex; flex-direction: column; min-height: 100vh; }
+        header { background: linear-gradient(135deg, var(--dark) 0%, var(--grey) 100%); color: var(--white); padding: 30px 20px 15px 20px; text-align: center; border-bottom: 4px solid var(--gold); }
+        .logo-placeholder { font-size: 2.5rem; color: var(--gold); margin-bottom: 5px; }
+        header h1 { font-size: 2.2rem; letter-spacing: 2px; margin-bottom: 5px; }
+        header h2 { font-size: 1.1rem; color: var(--gold); font-weight: 400; text-transform: uppercase; }
+        nav { background: var(--dark); text-align: center; padding: 10px 0; }
+        nav a { color: var(--white); text-decoration: none; padding: 8px 16px; margin: 0 5px; font-weight: 600; text-transform: uppercase; font-size: 0.9rem; }
+        nav a:hover, nav a.active { color: var(--gold); border-bottom: 2px solid var(--gold); }
+        .container { max-width: 1100px; margin: 40px auto; padding: 0 20px; flex: 1; }
+        section { background: var(--white); padding: 35px; margin-bottom: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        h3 { color: var(--dark); border-left: 4px solid var(--gold); padding-left: 15px; margin-bottom: 20px; font-size: 1.6rem; text-transform: uppercase; }
+        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .contact-method { margin-bottom: 20px; background: var(--light-grey); padding: 15px; border-radius: 6px; }
+        .contact-method strong { color: var(--dark); display: block; font-size: 1.1rem; margin-bottom: 5px; }
+        .contact-method a { color: var(--gold); text-decoration: none; font-weight: bold; font-size: 1.2rem; }
+        .contact-method a:hover { text-decoration: underline; }
+        .branch-container { display: flex; flex-direction: column; gap: 10px; }
+        .branch-item { background: #fff8eb; border: 1px solid var(--light-gold); padding: 12px 18px; border-radius: 6px; font-weight: 500; }
+        .branch-item.main-office { border-left: 5px solid var(--gold); background: #fffdf9; }
+        .social-link { display: inline-block; background: var(--dark); color: var(--white); padding: 8px 16px; border-radius: 4px; text-decoration: none; margin: 5px 5px 5px 0; font-weight: 600; }
+        .social-link:hover { background: var(--gold); color: var(--dark); }
+        footer { background: var(--dark); color: var(--white); padding: 40px 20px; margin-top: auto; }
+        .footer-grid { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+        .footer-col h4 { color: var(--gold); margin-bottom: 15px; text-transform: uppercase; }
+        .footer-col p { color: #ccc; }
+        .footer-bottom { text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #333; font-size: 0.85rem; color: #777; }
+    </style>
+</head>
+<body>
+
+    <header>
+       <img src="LOGOO.jpeg" alt="TL-TRENDS" style="width: 15%; height: auto; border-radius: 4px;">
+        <h1>TANG LONG COMPANY LTD.</h1>
+        <h2>TL-TRENDS</h2>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="products.html">Products</a>
+       <a href="contact.html" onclick="delayPage(event, 'contact & branches.html')">Contact & Branches</a>
+	   
+	   <div id="google_translate_element"></div>
+    </nav>
+
+    <div class="container">
+        <div class="grid-2">
+            <!-- Contact Info -->
+            <section>
+                <h3>Get In Touch</h3>
+                <p style="margin-bottom: 20px;">Have questions regarding commercial wholesale orders or retail shipments? Connect directly with us:</p>
+                
+                <div class="contact-method">
+                    <strong>📞 Call / WhatsApp Support:</strong>
+                    <a href="https://wa.me/233555214458" target="_blank">055 521 4458</a>
+                </div>
+				
+				<div class="customer service">
+                    <strong>📞 Call Customer Service: 0531097990</strong>
+                </div>
+
+                <div class="contact-method">
+                    <strong>✉️ Corporate Email:</strong>
+                    <a href="mailto:tradinginafrica@hotmail.com" style="font-size: 1.1rem;">tradinginafrica@hotmail.com</a>
+                </div>
+
+                <div class="contact-method" style="background: none; padding: 0;">
+                    <strong style="margin-bottom: 10px;">📲 Connect via Social Media:</strong>
+                    <a href="#" class="social-link">Facebook: TL Trends</a>
+                    <a href="#" class="social-link">Instagram: @tltrends_</a>
+                    <a href="#" class="social-link">TikTok: TL Trends</a>
+                </div>
+            </section>
+
+            <!-- Physical Locations -->
+            <section>
+                <h3>Our Outlets & Branches</h3>
+                <div class="branch-container">
+                    <div class="branch-item main-office">
+                        <strong>🏢 Main Head Branch (Accra)</strong>
+                        Behind the Accra Post Office, Lutterodt Street, Accra, Ghana.
+                    </div>
+                    <div class="branch-item">📍 Accra-CMB 
+					<P>📞0(233)534377096</P>
+					</div>
+                    <div class="branch-item">📍 Accra-Tudu 
+					<P>📞0(233)592328765</P>
+					</div>
+                    <div class="branch-item">📍 Accra-Rawlings Park
+					<P>📞0(233)247278016</P>
+					</div>
+                    <div class="branch-item">📍 Kasoa Branch
+					     <P>📞0(233)531653449</P>
+					</div>
+                    <div class="branch-item">📍 Kumasi Branch 1 & 2
+					<P>0(233)531097981 / 0(233)531097982</P>
+					</div>
+                    <div class="branch-item" style="background: #fff;">📍 (IVORY COAST)Côte d'Ivoire
+					<P>📞+225 0788889432</p>
+					</div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>TL-TRENDS</h4>
+                <p>Wear Confidence. Live the Trend.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Support Times</h4>
+                <p>Monday - Saturday: Active Commercial Hours</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Tang Long Company / TL-TRENDS. All Rights Reserved.</p>
+        </div>
+    </footer>
+<script>
+function delayPage(event, url) {
+    event.preventDefault();
+
+    setTimeout(function () {
+        window.location.href = url;
+    }, 2000); // 2 seconds
+}s
+</script>
+
+<script>
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,fr,zh-CN',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+    }, 'google_translate_element');
+}
+</script>
+</body>
+</html>
